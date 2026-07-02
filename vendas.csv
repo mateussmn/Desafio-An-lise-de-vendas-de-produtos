@@ -1,7 +1,7 @@
-Produto,Categoria,Quantidade,Venda,Entregue
-Notebook,Electronics,5,3000,True
-Smartphone,Electronics,10,500,False
-Camiseta,Apparel,20,20,True
-Cafeteira,Kitchen,3,100,False
-Tênis,Apparel,10,50,True
-Tablet,Electronics,2,1500,True
+Produto,Categoria,Quantidade,Venda,Entregue,Preco
+Notebook,Electronics,5,3000,True,11000.50
+Smartphone,Electronics,10,500,False,1200
+Camiseta,Apparel,20,20,True,20
+Cafeteira,Kitchen,3,100,False,340.67
+Tênis,Apparel,10,50,True,670.67
+Tablet,Electronics,2,1500,True,1234.78
