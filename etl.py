@@ -16,6 +16,13 @@ def filtrar_produtos_nao_entregues(lista :list[dict]) -> list[dict]:
             lista_com_produtos_filtrados.append(produto)
     return lista_com_produtos_filtrados
 
+def somar_valor_produtos_entregues(lista_com_produtos_filtrados: list[dict]) ->float:
+    valor_total = 0.0
+    for produto in lista_com_produtos_filtrados:
+        valor_total += float(produto.get("Preco", 0)) * float(produto.get("Quantidade", 0))
+    return round(valor_total, 2)
+
 lista_produtos = ler_csv(path_arquivo)
 produtos_entregues = filtrar_produtos_nao_entregues(lista_produtos)
-print(produtos_entregues)
+valor_produtos_entregues = somar_valor_produtos_entregues(produtos_entregues)
+print(valor_produtos_entregues)
