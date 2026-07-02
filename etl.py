@@ -9,4 +9,13 @@ def ler_csv(nome_do_aquivo_csv: str) -> list[dict]:
             lista.append(linha)
     return lista
 
-print(ler_csv(path_arquivo))
+def filtrar_produtos_nao_entregues(lista :list[dict]) -> list[dict]:
+    lista_com_produtos_filtrados = []
+    for produto in lista:
+        if produto.get("Entregue") == "True":
+            lista_com_produtos_filtrados.append(produto)
+    return lista_com_produtos_filtrados
+
+lista_produtos = ler_csv(path_arquivo)
+produtos_entregues = filtrar_produtos_nao_entregues(lista_produtos)
+print(produtos_entregues)
